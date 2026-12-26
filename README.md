@@ -83,6 +83,10 @@ cargo build --release --manifest-path src-tauri/Cargo.toml
 
 ---
 
+## 相关项目
+
+- **[ModelDeck](https://github.com/rowanjove/ModelDeck)**：CueVault 专注于极简、免配置的本地提示词库（桌面版或单 HTML 文件）；如果你需要同时连接云端 API、Ollama、ComfyUI 与 MCP 工具链的多模态 AI 桌面工作台，请配合使用 ModelDeck。
+
 ## 开源协议
 
 本项目基于 [MIT License](LICENSE) 开源。
