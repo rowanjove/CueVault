@@ -1,5 +1,7 @@
 # CueVault · 提示词库
 
+[English](README.en.md)
+
 <p align="center">
   <img src="docs/logo.png" alt="CueVault Logo" width="128" />
 </p>
